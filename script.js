@@ -51,3 +51,7 @@ document.querySelectorAll("pre code").forEach(bloco => {
   bloco.innerHTML = texto.replace(regra, (m, com, str) =>
     `<span class="${com ? "c" : str ? "s" : "k"}">${m}</span>`);
 });
+}
+- Edited by Swirlu
+
+
