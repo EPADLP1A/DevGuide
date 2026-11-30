@@ -5,3 +5,4 @@
 - Páginas: início, HTML, CSS, JavaScript, Git e GitHub, FAQ e sobre.
 - Menu responsivo, pesquisa, realce de código e botão interativo.
 - README, SECURITY, .gitignore e pasta `.github/workflows/`.
+ test
